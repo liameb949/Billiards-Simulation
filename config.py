@@ -20,7 +20,7 @@ FRICTION_COEFF = 0.015          # rolling resistance, balls assumed to roll with
 DECEL = FRICTION_COEFF * GRAVITY            # constant deceleration, ~5.79 in/s^2
 MPH_TO_IPS = 17.6               # 1 mph = 17.6 in/s
 MAX_HIT_MPH = 30.0              # strength 10
-CUSHION_RESTITUTION = 0.85      # rails are NOT perfectly elastic; ball-ball collisions are.
+CUSHION_RESTITUTION = 1.00      # rails are perfectly elastic; ball-ball collisions are.
                                 # Set to 1.0 if you want lossless rails too.
 STOP_SPEED = 0.25               # in/s: below this a ball is considered stopped
 
